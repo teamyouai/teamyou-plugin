@@ -1,0 +1,17 @@
+{
+  "name": "teamyou",
+  "owner": {
+    "name": "Team You, Inc",
+    "url": "https://www.teamyou.com"
+  },
+  "metadata": {
+    "description": "One store of knowledge, tasks, projects and documents that all of a person's AI agents share. Search what they saved, save what should last, and pick up work other agents handed over."
+  },
+  "plugins": [
+    {
+      "name": "teamyou",
+      "source": "./",
+      "description": "One store of knowledge, tasks, projects and documents that all of a person's AI agents share. Search what they saved, save what should last, and pick up work other agents handed over."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "teamyou": {
+      "type": "http",
+      "url": "https://www.teamyou.com/mcp"
+    }
+  }
+}

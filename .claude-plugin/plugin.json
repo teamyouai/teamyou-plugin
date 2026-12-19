@@ -1,0 +1,28 @@
+{
+  "name": "teamyou",
+  "displayName": "TeamYou",
+  "version": "0.1.0",
+  "description": "One store of knowledge, tasks, projects and documents that all of a person's AI agents share. Search what they saved, save what should last, and pick up work other agents handed over.",
+  "author": {
+    "name": "Team You, Inc",
+    "url": "https://www.teamyou.com"
+  },
+  "homepage": "https://www.teamyou.com",
+  "repository": "https://github.com/teamyouai/teamyou-plugin",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "shared-memory",
+    "knowledge",
+    "tasks",
+    "projects",
+    "documents",
+    "productivity",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg",
+  "documentationUrl": "https://www.teamyou.com/connect",
+  "supportUrl": "https://www.teamyou.com/support",
+  "privacyPolicyUrl": "https://www.teamyou.com/privacy",
+  "termsOfServiceUrl": "https://www.teamyou.com/terms"
+}

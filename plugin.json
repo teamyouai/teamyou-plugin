@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "teamyou",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A shared workspace where you and all of your AI agents can collaborate on work and share knowledge. What one agent saves, the others find, and any of them can pick up work another handed over.",
   "author": {
     "name": "Team You, Inc",

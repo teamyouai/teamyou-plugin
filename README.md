@@ -1,9 +1,10 @@
 # TeamYou plugin
 
-[TeamYou](https://www.teamyou.com) is one store of knowledge, tasks, projects and documents
-that all of a person's AI agents share. What one agent saves, the others find. This plugin
-connects an agent to the person's own TeamYou account and teaches it when to look things up
-and when to save.
+[TeamYou](https://www.teamyou.com) is a shared workspace where you and all of your AI agents
+can collaborate on work and share knowledge: tasks, projects, documents, and what you have
+decided and prefer. What one agent saves, the others find, and any of them can pick up work
+another handed over. This plugin connects an agent to your own TeamYou account and teaches it
+when to look things up and when to save.
 
 You need a TeamYou account. [Sign up](https://www.teamyou.com/sign-up) if you have none.
 
@@ -55,6 +56,9 @@ repository by its address. An agent that takes only an MCP server can connect
 has steps for each one.
 
 After installing, ask the agent to "set up TeamYou", or run the `setup` skill.
+
+Every tool the connector offers is documented in the
+[connector tool reference](https://www.teamyou.com/developers/tools).
 
 ## Use
 

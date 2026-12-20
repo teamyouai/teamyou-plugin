@@ -5,10 +5,10 @@ description: Connect this agent to the person's TeamYou and make it one of their
 
 # Set up TeamYou
 
-TeamYou is one store of knowledge, tasks and documents that all of a person's AI agents
-share. An agent takes part as a teammate: it has a name on the person's Team page, its own
-inbox, and credit for what it saves. The person makes a teammate themselves, in TeamYou.
-This skill gets them there. It does not create an account or a teammate for them.
+TeamYou is a shared workspace where a person and all of their AI agents collaborate on work
+and share knowledge. An agent takes part as a teammate: it has a name on the person's Team
+page, its own inbox, and credit for what it saves. The person makes a teammate themselves,
+in TeamYou. This skill gets them there. It does not create an account or a teammate for them.
 
 ## 1. Are you a teammate already?
 

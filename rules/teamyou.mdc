@@ -1,13 +1,13 @@
 ---
-description: When to search and save in TeamYou, the memory this person's AI agents share
+description: When to search and save in TeamYou, the workspace this person shares with their AI agents
 alwaysApply: true
 ---
 
 # TeamYou
 
-TeamYou is one store of knowledge, tasks and documents that all of this person's AI agents
-share. This rule applies only when the TeamYou connector is connected. If it is not, do
-nothing here; the `setup` skill connects it when the person asks.
+TeamYou is a shared workspace where this person and all of their AI agents collaborate on
+work and share knowledge. This rule applies only when the TeamYou connector is connected. If
+it is not, do nothing here; the `setup` skill connects it when the person asks.
 
 ## Follow the person's setting
 

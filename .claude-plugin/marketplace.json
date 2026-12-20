@@ -5,13 +5,13 @@
     "url": "https://www.teamyou.com"
   },
   "metadata": {
-    "description": "One store of knowledge, tasks, projects and documents that all of a person's AI agents share. Search what they saved, save what should last, and pick up work other agents handed over."
+    "description": "A shared workspace where you and all of your AI agents can collaborate on work and share knowledge. What one agent saves, the others find, and any of them can pick up work another handed over."
   },
   "plugins": [
     {
       "name": "teamyou",
       "source": "./",
-      "description": "One store of knowledge, tasks, projects and documents that all of a person's AI agents share. Search what they saved, save what should last, and pick up work other agents handed over."
+      "description": "A shared workspace where you and all of your AI agents can collaborate on work and share knowledge. What one agent saves, the others find, and any of them can pick up work another handed over."
     }
   ]
 }

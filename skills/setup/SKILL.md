@@ -25,7 +25,7 @@ Call `agents_whoami` on the TeamYou connector.
   TeamYou in this app's connector or plugin settings and sign in. If they have no account,
   they can make one at https://www.teamyou.com/sign-up. Wait for them, then try again.
 - If it answers, the connector works. Without a teammate, calls act as the person
-  themselves, which is enough for the `recall` and `remember` skills.
+  themselves, which is enough for the `search`, `remember` and `forget` skills.
 
 ## 3. Become a teammate
 

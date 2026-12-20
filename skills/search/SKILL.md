@@ -1,9 +1,9 @@
 ---
-name: recall
+name: search
 description: Look something up in the person's TeamYou, the memory their AI agents share - a person, project, decision, preference, task or document they saved. Use when they ask what TeamYou has on something, ask you to check or search TeamYou, or ask about something they saved there.
 ---
 
-# Recall from TeamYou
+# Search TeamYou
 
 TeamYou holds what the person and their AI agents have saved: topics with details, tasks,
 projects, areas and documents. This skill finds something in it with the TeamYou connector's
@@ -25,7 +25,7 @@ question that has nothing to do with them or their work.
 
 ## How to look
 
-1. Call `search` with the person's own words as `query`. It returns one ranked list across
+1. Call the connector's `search` tool with the person's own words as `query`. It returns one ranked list across
    topics, details, tasks, projects, areas and documents.
 2. If nothing useful comes back, try once or twice more with other words: a name, a synonym,
    the project it belongs to.

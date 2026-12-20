@@ -1,6 +1,6 @@
 ---
 name: remember
-description: Save something to the person's TeamYou so their other AI agents can find it - a decision and why, a preference or correction, a person and their role, a commitment as a task. Use when they ask you to remember, save or note something, or to update or correct what TeamYou holds.
+description: Save something to the person's TeamYou so their other AI agents can find it - a decision and why, a preference or correction, a person and their role, a commitment as a task. Use when they ask you to remember, save or note something, or to update or correct what TeamYou holds. To remove something, use the forget skill.
 ---
 
 # Remember in TeamYou
@@ -39,7 +39,7 @@ have nothing to save. Do not save a transcript or a summary of the conversation.
 
 ## How to save
 
-1. Call `search` first. If TeamYou already holds the fact, update it; never save a second
+1. Call the connector's `search` tool first. If TeamYou already holds the fact, update it; never save a second
    copy or a fact that contradicts one already there.
 2. A fact about a person, project or subject goes on its topic: `details_add` to add,
    `details_update` to correct. One fact per detail, written to stand on its own (who or
@@ -47,5 +47,5 @@ have nothing to save. Do not save a transcript or a summary of the conversation.
 3. Something to do becomes a task: `tasks_create`, with the context in its description.
 4. Tell the person in one line what you saved and where.
 
-A tool that changes or removes something that exists may ask the person to confirm. That is
-expected: let them decide.
+A tool that changes something that exists may ask the person to confirm. That is expected:
+let them decide. When they ask you to forget or remove something, use the `forget` skill.

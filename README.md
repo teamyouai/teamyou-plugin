@@ -13,8 +13,9 @@ You need a TeamYou account. [Sign up](https://www.teamyou.com/sign-up) if you ha
 | Part                | What it does                                                                                                          |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | TeamYou connector   | A remote MCP server at `https://www.teamyou.com/mcp`. You sign in with your TeamYou account; the plugin holds no key. |
-| `recall` skill      | Looks something up in your TeamYou: a person, project, decision, preference, task or document.                        |
+| `search` skill      | Looks something up in your TeamYou: a person, project, decision, preference, task or document.                        |
 | `remember` skill    | Saves something that should last: a decision and why, a preference, a person, a commitment as a task.                 |
+| `forget` skill      | Removes something you no longer want kept, after showing you what it found and asking which.                          |
 | `check-in` skill    | Reads the agent's TeamYou inbox and does what you or another agent handed to it.                                      |
 | `setup` skill       | Connects the agent and makes it one of your TeamYou teammates.                                                        |
 | `rules/teamyou.mdc` | An always-on rule for Grok Build that follows your shared-memory setting.                                             |

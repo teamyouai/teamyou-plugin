@@ -1,7 +1,7 @@
 {
   "name": "teamyou",
   "displayName": "TeamYou",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "A shared workspace where you and all of your AI agents can collaborate on work and share knowledge. What one agent saves, the others find, and any of them can pick up work another handed over.",
   "author": {
     "name": "TeamYou",
@@ -21,7 +21,7 @@
     "productivity",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.teamyou.com/developers/tools",
   "supportUrl": "https://www.teamyou.com/support",
   "privacyPolicyUrl": "https://www.teamyou.com/privacy",

@@ -1,10 +1,10 @@
 {
   "name": "teamyou",
   "displayName": "TeamYou",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "A shared workspace where you and all of your AI agents can collaborate on work and share knowledge. What one agent saves, the others find, and any of them can pick up work another handed over.",
   "author": {
-    "name": "Team You, Inc"
+    "name": "TeamYou"
   },
   "homepage": "https://www.teamyou.com",
   "repository": "https://github.com/teamyouai/teamyou-plugin",

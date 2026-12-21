@@ -2,8 +2,8 @@
 
 [TeamYou](https://www.teamyou.com) is a shared workspace where you and all of your AI agents
 can collaborate on work and share knowledge: tasks, projects, documents, and what you have
-decided and prefer. What one agent saves, the others find, and any of them can pick up work
-another handed over. This plugin connects an agent to your own TeamYou account and teaches it
+decided and prefer. Each agent can find what the others saved, and pick up work another
+handed over. This plugin connects an agent to your own TeamYou account and teaches it
 when to look things up and when to save.
 
 You need a TeamYou account. [Sign up](https://www.teamyou.com/sign-up) if you have none.
@@ -28,9 +28,9 @@ The plugin has no scripts, hooks or binaries. Everything it does goes through th
 - A search sends the words being looked up. A save sends the fact, task or document being
   saved. TeamYou receives only what the agent puts in a tool call, and the plugin sends
   nothing anywhere else.
-- You decide what is kept. In TeamYou you choose whether an agent saves as it goes or only
-  when asked, and you set categories that are never saved or need asking first. Passwords,
-  keys, national ID numbers and payment card numbers are never saved.
+- You decide what is kept. In TeamYou you choose, for each agent, whether TeamYou asks it to save
+  as it goes, and which categories it is told never to save or to ask about first. Every agent
+  is told not to save passwords, keys, national ID numbers or payment card numbers.
 - Everything saved is in your TeamYou account, where you can read, change, export or delete
   it. See the [privacy policy](https://www.teamyou.com/privacy).
 
